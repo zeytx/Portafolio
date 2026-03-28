@@ -14,15 +14,13 @@
     <link rel="stylesheet" href="css/styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
     <!-- Navigation -->
     <nav class="navbar" id="navbar">
         <div class="nav-container">
-            <a href="#hero" class="nav-logo">
-                <span class="logo-bracket">&lt;</span>AN<span class="logo-bracket">/&gt;</span>
-            </a>
+            <a href="#hero" class="nav-logo">AN<span class="logo-dot">.</span></a>
             <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
                 <span></span>
                 <span></span>
@@ -87,24 +85,19 @@
                 </div>
             </div>
             <div class="hero-visual" data-animate="fade-left" data-delay="300">
-                <div class="hero-card">
-                    <div class="card-header">
-                        <div class="card-dots">
-                            <span></span><span></span><span></span>
-                        </div>
-                        <span class="card-title">profile.json</span>
+                <div class="orbital-container">
+                    <div class="orbital-core">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
                     </div>
-                    <pre class="card-code"><code>{
-  <span class="code-key">"name"</span>: <span class="code-string">"Alvaro Nuñez"</span>,
-  <span class="code-key">"role"</span>: <span class="code-string">"Software Developer"</span>,
-  <span class="code-key">"location"</span>: <span class="code-string">"Lima, Perú"</span>,
-  <span class="code-key">"skills"</span>: [
-    <span class="code-string">"Java"</span>, <span class="code-string">"Python"</span>,
-    <span class="code-string">"Flutter"</span>, <span class="code-string">"C#"</span>,
-    <span class="code-string">"JavaScript"</span>, <span class="code-string">"HTML/CSS"</span>
-  ],
-  <span class="code-key">"passion"</span>: <span class="code-string">"Building great software"</span>
-}</code></pre>
+                    <div class="orbit-ring orbit-ring-1">
+                        <div class="orbit-dot"></div>
+                    </div>
+                    <div class="orbit-ring orbit-ring-2">
+                        <div class="orbit-dot"></div>
+                    </div>
+                    <div class="orbit-ring orbit-ring-3">
+                        <div class="orbit-dot"></div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -356,7 +349,12 @@
                         </div>
                     </div>
                     <h3 class="project-title">Estrés PSS-14</h3>
-                    <p class="project-description">Proyecto capstone de análisis de estrés utilizando la escala PSS-14 (Perceived Stress Scale). Procesamiento de datos y visualización de resultados.</p>
+                    <p class="project-description">
+                        Sistema SaaS de evaluación y predicción de estrés percibido basado en la escala validada PSS-14.
+                        Arquitectura full-stack con modelo XGBoost optimizado mediante HalvingGridSearchCV y validación estratificada 5-fold,
+                        feature engineering avanzado, explicabilidad con SHAP y análisis contextualizado con GPT-4.
+                        Incluye dashboard administrativo con monitoreo de métricas, distribución poblacional y capacidad de reentrenamiento en producción.
+                    </p>
                     <div class="project-tech">
                         <span>Python</span>
                         <span>Data Analysis</span>
@@ -376,7 +374,10 @@
                         </div>
                     </div>
                     <h3 class="project-title">Chatbot</h3>
-                    <p class="project-description">Chatbot inteligente desarrollado en Python. Procesamiento de lenguaje natural para responder consultas de usuarios de forma automatizada.</p>
+                    <p class="project-description">
+                        Chatbot inteligente desarrollado en Python con integración de modelos de lenguaje (LLM) para automatización de respuestas.
+                        Incluye manejo de contexto conversacional, validación de entradas y arquitectura modular orientada a producción.
+                    </p>
                     <div class="project-tech">
                         <span>Python</span>
                         <span>NLP</span>
@@ -396,7 +397,12 @@
                         </div>
                     </div>
                     <h3 class="project-title">WebVentas</h3>
-                    <p class="project-description">Plataforma web de ventas online desarrollada como proyecto de calidad de software. Catálogo de productos, carrito de compras y gestión de pedidos.</p>
+                    <p class="project-description">
+                        Plataforma de comercio electrónico desarrollada bajo arquitectura MVC con separación clara de capas (modelo, vista y controlador).
+                        Implementa autenticación y autorización basada en roles, persistencia en base de datos relacional,
+                        gestión de sesiones y lógica de negocio desacoplada.
+                        Diseñada con enfoque en calidad de software y buenas prácticas de ingeniería.
+                    </p>
                     <div class="project-tech">
                         <span>HTML</span>
                         <span>CSS</span>
@@ -436,7 +442,12 @@
                         </div>
                     </div>
                     <h3 class="project-title">Registro de Ventas</h3>
-                    <p class="project-description">Aplicación de escritorio en C# para el registro y control de ventas. Gestión de inventario, reportes y seguimiento de transacciones comerciales.</p>
+                    <p class="project-description">
+                        Sistema de gestión comercial de escritorio desarrollado en C# para el registro y control de ventas.
+                        Incluye gestión de inventario, persistencia de datos, control de stock en tiempo real,
+                        generación y exportación de reportes, y seguimiento detallado de transacciones.
+                        Diseñado como solución integral para pequeñas operaciones comerciales.
+                    </p>
                     <div class="project-tech">
                         <span>C#</span>
                         <span>.NET</span>

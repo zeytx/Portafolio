@@ -204,7 +204,7 @@ window.addEventListener('mousemove', (e) => {
 // ===========================
 console.log(
     '%c¡Hola! 👋 Gracias por revisar mi código.',
-    'color: #6366f1; font-size: 16px; font-weight: bold;'
+    'color: #00d4aa; font-size: 16px; font-weight: bold;'
 );
 console.log(
     '%c¿Buscas un desarrollador? → github.com/zeytx',
